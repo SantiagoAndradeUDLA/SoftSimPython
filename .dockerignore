@@ -1,0 +1,19 @@
+# Git
+.git
+.gitignore
+
+# Docker
+Dockerfile
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Unnecessary files for the server
+CODIGOESP32FUNCIONAL.ino
+LICENSE
+data_simulator.py
+gui.py
+main.py
